@@ -1,0 +1,12 @@
+test_approval (test_review_workflow.TestReviewWorkflow.test_approval) ... ok
+test_duplicate_approval (test_review_workflow.TestReviewWorkflow.test_duplicate_approval) ... ok
+test_immutability (test_review_workflow.TestReviewWorkflow.test_immutability) ... ok
+test_invalid (test_review_workflow.TestReviewWorkflow.test_invalid) ... ok
+test_rejection (test_review_workflow.TestReviewWorkflow.test_rejection) ... ok
+test_revenue_import (test_review_workflow.TestReviewWorkflow.test_revenue_import) ... ok
+test_submit_retry (test_review_workflow.TestReviewWorkflow.test_submit_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.008s
+
+OK

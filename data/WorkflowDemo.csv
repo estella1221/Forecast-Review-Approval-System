@@ -1,0 +1,4 @@
+RequestID,ForecastKey,Status,Original,Effective,EvidenceType
+DEMO-1,USGROCERY_2025-10_2025-11_holt-winters,Approved,77197.553939,79513.48,"Local simulation, not live approval"
+DEMO-2,USGROCERY_2025-10_2025-12_holt-winters,Rejected,81597.642618,81597.642618,"Local simulation, not live approval"
+DEMO-3,USGROCERY_2025-10_2026-01_holt-winters,Pending,76846.525665,76846.525665,"Local simulation, not live approval"

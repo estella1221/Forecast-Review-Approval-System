@@ -1,0 +1,16 @@
+Title,TargetMonth,ForecastVersion,Model,OriginalRevenueUSDMillions,ActualRevenueUSDMillions,Horizon,RecordType,Unit
+USGROCERY_2025-10_2025-11_holt-winters,2025-11,2025-10,Holt-Winters,77197.553939,77026.0,1,Historical replay,USD Millions
+USGROCERY_2025-10_2025-12_holt-winters,2025-12,2025-10,Holt-Winters,81597.642618,79894.0,2,Historical replay,USD Millions
+USGROCERY_2025-10_2026-01_holt-winters,2026-01,2025-10,Holt-Winters,76846.525665,76992.0,3,Historical replay,USD Millions
+USGROCERY_2026-01_2026-02_holt-winters,2026-02,2026-01,Holt-Winters,71103.500705,68687.0,1,Historical replay,USD Millions
+USGROCERY_2026-01_2026-03_holt-winters,2026-03,2026-01,Holt-Winters,78468.575009,75493.0,2,Historical replay,USD Millions
+USGROCERY_2026-01_2026-04_holt-winters,2026-04,2026-01,Holt-Winters,76111.671345,75045.0,3,Historical replay,USD Millions
+USGROCERY_2026-04_2026-05_holt-winters,2026-05,2026-04,Holt-Winters,79072.217671,79793.0,1,Historical replay,USD Millions
+USGROCERY_2026-04_2026-06_holt-winters,2026-06,2026-04,Holt-Winters,76520.397263,75534.0,2,Historical replay,USD Millions
+USGROCERY_2026-04_2026-07_holt-winters,2026-07,2026-04,Holt-Winters,78834.391652,78734.0,3,Historical replay,USD Millions
+USGROCERY_2026-07_2026-08_holt-winters,2026-08,2026-07,Holt-Winters,78013.064796,77619.0,1,Historical replay,USD Millions
+USGROCERY_2026-07_2026-09_holt-winters,2026-09,2026-07,Holt-Winters,75080.160849,75762.0,2,Historical replay,USD Millions
+USGROCERY_2026-07_2026-10_holt-winters,2026-10,2026-07,Holt-Winters,77172.725711,78685.0,3,Historical replay,USD Millions
+USGROCERY_2026-10_2026-11_holt-winters,2026-11,2026-10,Holt-Winters,78133.270161,,1,Forward forecast,USD Millions
+USGROCERY_2026-10_2026-12_holt-winters,2026-12,2026-10,Holt-Winters,82452.072891,,2,Forward forecast,USD Millions
+USGROCERY_2026-10_2027-01_holt-winters,2027-01,2026-10,Holt-Winters,77771.91783,,3,Forward forecast,USD Millions

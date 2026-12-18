@@ -1,0 +1,19 @@
+Title,Product,TargetMonth,ForecastVersion,Model,OriginalUnits
+F001,Household,2027-01-01,2026-12,XGBoost,1200
+F002,Grocery,2027-01-01,2026-12,XGBoost,3400
+F003,Electronics,2027-01-01,2026-12,Holt-Winters,850
+F004,Clothing,2027-01-01,2026-12,XGBoost,2100
+F005,Office Supplies,2027-01-01,2026-12,XGBoost,950
+F006,Personal Care,2027-01-01,2026-12,Holt-Winters,1600
+F007,Household,2027-02-01,2026-12,XGBoost,1260
+F008,Grocery,2027-02-01,2026-12,XGBoost,3570
+F009,Electronics,2027-02-01,2026-12,Holt-Winters,892
+F010,Clothing,2027-02-01,2026-12,XGBoost,2205
+F011,Office Supplies,2027-02-01,2026-12,XGBoost,998
+F012,Personal Care,2027-02-01,2026-12,Holt-Winters,1680
+F013,Household,2027-02-01,2027-01,XGBoost,1296
+F014,Grocery,2027-02-01,2027-01,XGBoost,3672
+F015,Electronics,2027-02-01,2027-01,Holt-Winters,918
+F016,Clothing,2027-02-01,2027-01,XGBoost,2268
+F017,Office Supplies,2027-02-01,2027-01,XGBoost,1026
+F018,Personal Care,2027-02-01,2027-01,Holt-Winters,1728
